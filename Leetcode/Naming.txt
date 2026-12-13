@@ -1,0 +1,6 @@
+Naming Structure of Files =>
+
+YYMMDD_{E|M|H}_{Name}.lang
+Date_Difficulty_Name.language
+
+Ex: 261213_E_Replace_All_Digits_With_Chars.cpp
